@@ -2,11 +2,6 @@
 
 ## Tasks and Responsibilities
 
-
-# OOP-ex4
-
-## Tasks and Responsibilities
-
 | Number | Description           | Responsible | Finished | Notes       |
 |--------|-----------------------|-------------|----------|-------------|
 | 0      | Initial Build         | Maayan      |          |             |
