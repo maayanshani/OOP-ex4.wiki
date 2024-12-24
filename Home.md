@@ -13,9 +13,12 @@
 | 4 + 5 Sun & SunHalo   | M / R     |          |
 | 6 Avatar           | A lot.. Need to divide to parts      |          |
 | 6.4 Numeric life   | Maayan      |          |
+|7 Vegatation        |             |         |
+|        |             |         |
+|      |             |         |
 
 ## Additional Options
-1. 6.6 - Add moving 
+1. 6.6 - Add more animations
 
 
 ## Todo
