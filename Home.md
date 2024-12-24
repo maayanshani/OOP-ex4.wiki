@@ -1,7 +1,7 @@
 # OOP-ex4
 
 ## Instructions
-Dont use magic numbers and magic strings. all the time use them through the constants file.
+Don't use magic numbers and magic strings. all the time use them through the constants file.
 
 ## Tasks and Responsibilities
 
