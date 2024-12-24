@@ -7,18 +7,18 @@
 
 ## Tasks and Responsibilities
 
-| Number | Description           | Responsible | Finished |
-|--------|-----------------------|-------------|----------|
-| 0      | Initial Build         | Maayan      |          |
-|        | Constants Class       | Maayan      |          |
-| 1      | Sky and Additions     | Rotem       |          |
-| 2.1    | Ground                | Maayan      |          |
-| 2.2    | Terrain               | Maayan      |          |
-| 3      | Light and Darkness    | Rotem       |          |
-| 4 + 5  | Sun & SunHalo         | M / R       |          |
-| 6      | Avatar                | A lot.. Need to divide to parts |          |
-| 6.4    | Numeric life          | Maayan      |          |
-| 7      | Vegetation            |             |          |
+| Number | Description           | Responsible | Finished | Notes       |
+|--------|-----------------------|-------------|----------|-------------|
+| 0      | Initial Build         | Maayan      |          |             |
+|        | Constants Class       | Maayan      |          |             |
+| 1      | Sky and Additions     | Rotem       |          |             |
+| 2.1    | Ground                | Maayan      |          |             |
+| 2.2    | Terrain               | Maayan      |          |             |
+| 3      | Light and Darkness    | Rotem       |          |             |
+| 4 + 5  | Sun & SunHalo         | M / R       |          |             |
+| 6      | Avatar                |             |          |A lot.<br>Need to divide to parts|
+| 6.4    | Numeric life          | Maayan      |          |             |
+| 7      | Vegetation            |             |          |Supposed to be difficult.<br>I guess it will take a lot of time |
 
 ## Additional Options
 1. 6.6 - Add more animations
