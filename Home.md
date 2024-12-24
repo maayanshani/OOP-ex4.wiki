@@ -4,7 +4,7 @@
 
 | Number | Description           | Responsible | Finished | Notes       |
 |--------|-----------------------|-------------|----------|-------------|
-| 0      | Initial Build         | Maayan      |          |             |
+| 0      | Initial Build         | Maayan      |          |Update all the time|
 |        | Constants Class       | Maayan      |          |             |
 | 1      | Sky and Additions     | Rotem       |          |             |
 | 2.1    | Ground                | Maayan      |          |             |
