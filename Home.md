@@ -5,6 +5,7 @@ Don't use magic numbers and magic strings. all the time use them through the con
 
 ## Tasks and Responsibilities
 More details after the chart
+a
 
 | Number | Description           | Responsible | Progress | Notes       |
 |--------|-----------------------|-------------|----------|-------------|
