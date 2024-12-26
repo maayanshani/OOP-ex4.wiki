@@ -7,7 +7,7 @@ Don't use magic numbers and magic strings. all the time use them through the con
 
 | Number | Description           | Responsible | Finished | Notes       |
 |--------|-----------------------|-------------|----------|-------------|
-| 0      | Initial Build         | Maayan      |          |Update all the time|
+| 0      | Initial Build         | Maayan      |      V    |Update all the time|
 |        | Constants Class       | Maayan      |          |             |
 | 1      | Sky and Additions     | Rotem       |          |             |
 | 2.1    | Ground                | Maayan      |          |             |
