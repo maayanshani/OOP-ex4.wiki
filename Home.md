@@ -14,15 +14,16 @@ More details after the chart
 |        | Build Layers          | Rotem       |          |See my comment in the second wiki page|
 | 1      | Sky and Additions     | Rotem       |          |             |
 | 2.1    | Ground                | Maayan      |   DONE   |             |
-| 2.2    | Terrain               | Maayan      |          |Possible to add cartoon for fruits|
+| 2.2    | Terrain               | Maayan      |   DONE   |Possible to add cartoon for fruits|
 | 3      | Light and Darkness    | Rotem       |          |             |
 | 4 + 5  | Sun & SunHalo         | Rotem       |          |             |
 | 6      | Avatar                | Maayan      |          |A lot.<br>Need to divide to parts.<br>Possible to add cartoon for the avatar|
 | 6.4    | Numeric life          | Maayan      |          |             |
-| 7      | Flora                |  Rotem       |          |Supposed to be difficult.<br>I guess it will take a lot of time |
+| 7      | Flora                 |  Rotem      |          |Supposed to be difficult.<br>I guess it will take a lot of time |
 | 7.6    | Layers summary        | M & R       |          |Making sure the game works well|
 | 8      | Cloud                 |  Maayan     |          |Possible to add cartoon for the cloud|
 | 8.3    | Rain                  | Maayan      |          |             |
+| 8.3    | Terrain endless world | Maayan      |          |             |
 | 9      | Endless world         |             |          |             |
 
 
