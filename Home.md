@@ -17,7 +17,7 @@ More details after the chart
 | 4 + 5  | Sun & SunHalo         | M / R       |          |             |
 | 6      | Avatar                |             |          |A lot.<br>Need to divide to parts.<br>Possible to add cartoon for the avatar|
 | 6.4    | Numeric life          | Maayan      |          |             |
-| 7      | Floara                |             |          |Supposed to be difficult.<br>I guess it will take a lot of time |
+| 7      | Flora                |             |          |Supposed to be difficult.<br>I guess it will take a lot of time |
 | 7.6    | Layers summary        | M & R       |          |Making sure the game works well|
 | 8      | Cloud                 |             |          |Possible to add cartoon for the cloud|
 | 8.3    | Rain                  |             |          |             |
