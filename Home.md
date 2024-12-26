@@ -12,11 +12,11 @@ More details after the chart
 | 0      | Initial Build         | Maayan      |   DONE   |             |
 |        | Constants Class       | Maayan      |   DONE   |             |
 |        | Build Layers          | Rotem       |   DONE - we need to talk about it       |See my comment in the second wiki page|
-| 1      | Sky and Additions     | Rotem       |   DONE       |  what is "additions"?           |
+| 1      | Sky and Additions     | Rotem       |   DONE   |  what is "additions"?           |
 | 2.1    | Ground                | Maayan      |   DONE   |             |
 | 2.2    | Terrain               | Maayan      |   DONE   |Possible to add cartoon for fruits|
-| 3      | Light and Darkness    | Rotem       |          |             |
-| 4 + 5  | Sun & SunHalo         | Rotem       |          |             |
+| 3      | Light and Darkness    | Rotem       |   DONE   |             |
+| 4 + 5  | Sun & SunHalo         | Rotem       |   on work       |             |
 | 6      | Avatar                | Maayan      |          |A lot.<br>Need to divide to parts.<br>Possible to add cartoon for the avatar|
 | 6.4    | Numeric life          | Maayan      |          |             |
 | 7      | Flora                 |  Rotem      |          |Supposed to be difficult.<br>I guess it will take a lot of time |
