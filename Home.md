@@ -81,7 +81,8 @@ More details after the chart
 - **Features**:
   - Create new objects dynamically while running using random seeds.
 
-- our layers (background sky, ground, sun and sunHalo, night, trees trunk, trees leaves, avatar, fruits, clouds)
+DESIGN QUESTIONS:
+- (M&R On Monday) our layers (background sky, ground, sun and sunHalo, night, trees trunk, trees leaves, avatar, fruits, clouds)
     layer 1: sky (background)
     layer 2: sunHalo
     layer 3: sun
@@ -90,6 +91,13 @@ More details after the chart
     layer 6: tree leaves
     layer 7: avatar & fruits & ground
     layer 8: night
+- (Maayan) the advantages of Block class instead of just GameObject - onCollision method
+- (Rotem) the "create" methods for Night, Sun, SunHalo (create method instead of adding Sun itself)
+- (Rotem) how to update the sunHalo location (override update or use addComponent with lambda)?
+- (Maayan) showing the energy - how to update it? contain a class or use callback?
+- (M&R On Monday) changing in the avatar - how to update other object obout a jump?
+
+
 
 
 ## Peace and Love
