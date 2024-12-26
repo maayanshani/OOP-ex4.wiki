@@ -10,6 +10,7 @@ More details after the chart
 |--------|-----------------------|-------------|----------|-------------|
 | 0      | Initial Build         | Maayan      |   DONE   |             |
 |        | Constants Class       | Maayan      |          |             |
+|        | Build Layers          | Rotem       |          |             |
 | 1      | Sky and Additions     | Rotem       |          |             |
 | 2.1    | Ground                | Maayan      |          |             |
 | 2.2    | Terrain               | Maayan      |          |Possible to add cartoon for fruits|
