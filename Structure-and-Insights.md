@@ -1,5 +1,16 @@
 ## Layer Structure
 
+allread exist: Maybe it's enough?
+```
+public final class Layer {
+    public static final int
+        BACKGROUND      = -200,
+        STATIC_OBJECTS  = -100,
+        DEFAULT         =  0,
+        FOREGROUND      =  100,
+        UI              =  200;
+```
+
 | Layer Number | Layer Name         | Description                        |
 |--------------|--------------------|------------------------------------|
 | 1            | Sky (Background)  | The sky as the base layer.         |
