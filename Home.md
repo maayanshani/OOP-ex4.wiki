@@ -10,7 +10,7 @@ More details after the chart
 | Number | Description           | Responsible | Progress | Notes       |
 |--------|-----------------------|-------------|----------|-------------|
 | 0      | Initial Build         | Maayan      |   DONE   |             |
-|        | Constants Class       | Maayan      |          |             |
+|        | Constants Class       | Maayan      |   DONE   |             |
 |        | Build Layers          | Rotem       |          |             |
 | 1      | Sky and Additions     | Rotem       |          |             |
 | 2.1    | Ground                | Maayan      |          |             |
