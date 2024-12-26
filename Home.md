@@ -9,11 +9,11 @@ More details after the chart
 
 | Number | Description           | Responsible | Progress | Notes       |
 |--------|-----------------------|-------------|----------|-------------|
-| 0      | Initial Build         | Maayan      |   DONE   |             |
-|        | Constants Class       | Maayan      |   DONE   |             |
+| 0      | Initial Build         | Maayan      |    DONE   |             |
+|        | Constants Class       | Maayan      |    DONE   |             |
 |        | Build Layers          | Rotem       |          |See my comment in the second wiki page|
 | 1      | Sky and Additions     | Rotem       |          |             |
-| 2.1    | Ground                | Maayan      |   DONE   |             |
+| 2.1    | Ground                | Maayan      |    DONE   |             |
 | 2.2    | Terrain               | Maayan      |          |Possible to add cartoon for fruits|
 | 3      | Light and Darkness    | Rotem       |          |             |
 | 4 + 5  | Sun & SunHalo         | Rotem       |          |             |
