@@ -14,14 +14,15 @@ public final class Layer {
 
 | Layer Number | Layer Name         | Description                        |
 |--------------|--------------------|------------------------------------|
-| 1            | Sky (Background)  | The sky as the base layer.         |
-| 2            | Sun Halo          | The glowing halo around the sun.   |
-| 3            | Sun               | The sun itself.                    |
-| 4            | Clouds & Rain     | Includes clouds and rain effects.  |
-| 5            | Tree Trunks       | Trunks of the trees.               |
-| 6            | Tree Leaves       | Leaves on the trees.               |
-| 7            | Avatar, Fruits, Ground | The main character, fruits, and the ground. |
-| 8            | Night             | The night layer for transitions.   |
+| -200 (Layer.BACKGROUND)            | SKY_LAYER (Background)  | The sky as the base layer.         |
+| -100 (Layer.STATIC_OBJECTS)           | SUN_HALO_LAYER          | The glowing halo around the sun.   |
+| -99 (Layer.STATIC_OBJECTS+1)           | SUN_LAYER               | The sun itself.                    |
+| -98 (Layer.STATIC_OBJECTS+2)            | CLOUDS_LAYER (Clouds & Rain)     | Includes clouds and rain effects.  |
+| -97 (Layer.STATIC_OBJECTS+3)           | TREES_TRUNKS_LAYER       | Trunks of the trees.               |
+| -96 (Layer.STATIC_OBJECTS+4)           | TREE_LEAVES_LAYER       | Leaves on the trees.               |
+| 0 (Layer.DEFAULT)           | AVATAR_LAYER (Avatar, Fruits, Ground) | The main character, fruits, and the ground. |
+| 1 (Layer.DEFAULT+1)           | NIGHT_LAYER             | The night layer for transitions.   |
+| 200 (Layer.UI)           | ENERGY_LAYER             | The layer where the energy is shown   |
 
 
 ## Task Details
