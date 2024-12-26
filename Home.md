@@ -4,10 +4,11 @@
 Don't use magic numbers and magic strings. all the time use them through the constants file.
 
 ## Tasks and Responsibilities
+More details after the chart
 
-| Number | Description           | Responsible | Finished | Notes       |
+| Number | Description           | Responsible | Progress | Notes       |
 |--------|-----------------------|-------------|----------|-------------|
-| 0      | Initial Build         | Maayan      |      V    |Update all the time|
+| 0      | Initial Build         | Maayan      |   DONE   |             |
 |        | Constants Class       | Maayan      |          |             |
 | 1      | Sky and Additions     | Rotem       |          |             |
 | 2.1    | Ground                | Maayan      |          |             |
@@ -16,31 +17,84 @@ Don't use magic numbers and magic strings. all the time use them through the con
 | 4 + 5  | Sun & SunHalo         | M / R       |          |             |
 | 6      | Avatar                |             |          |A lot.<br>Need to divide to parts.<br>Possible to add cartoon for the avatar|
 | 6.4    | Numeric life          | Maayan      |          |             |
-| 7      | Vegetation            |             |          |Supposed to be difficult.<br>I guess it will take a lot of time |
+| 7      | Floara                |             |          |Supposed to be difficult.<br>I guess it will take a lot of time |
 | 7.6    | Layers summary        | M & R       |          |Making sure the game works well|
 | 8      | Cloud                 |             |          |Possible to add cartoon for the cloud|
 | 8.3    | Rain                  |             |          |             |
 | 9      | Endless world         |             |          |             |
 
+## Task Details
+
+### 1. Sky
+- **Action**: Simple object addition
+
+### 2. Ground
+- **Classes**:
+  - **Block**: Create a new class `Block` (How?)
+  - **Terrain**: Create a new class `Terrain` (How?)
+
+### 3. Light and Darkness
+- **Classes**:
+  - **Night**: Create a new class `Night` and add a new `Block` object.
+- **Features**:
+  - Use `Transition` for changing transparency with a callback (code is given).
+
+### 4. Sun
+- **Classes**:
+  - **Sun**: Create a new class `Sun` and initialize a `GameObject`.
+- **Features**:
+  - Use `Transition` for sun animations.
+
+### 5. Sun Halo
+- **Classes**:
+  - **SunHalo**: Create a new class `SunHalo` and initialize a `GameObject`.
+- **Features**:
+  - Update location dynamically.
+
+### 6. Avatar
+- **Classes**:
+  - **Avatar**: Create a new `Avatar` class.
+- **Features**:
+  - Constructor is provided.
+  - Add methods: `gainEnergy`, `wasteEnergy`, and `addEnergy`.
+  - Implement animations and jumping.
+
+### 7. Flora
+- **Classes**:
+  - **Flora**: Create a class `Flora` with methods for creating trees.
+- **Features**:
+  - Create static trees.
+  - Add moving leaves with transitions and delays.
+  - Add fruits with collision strategies.
+
+### 8. Cloud
+- **Classes**:
+  - Create a new `Block` for clouds.
+- **Features**:
+  - Implement cloud movements and rain effects.
+
+### 9. Infinity World
+- **Classes**:
+  - **Camera**: Implement a new class `Camera`.
+- **Features**:
+  - Create new objects dynamically while running using random seeds.
 
 ## Peace and Love
 ```
     *****     *****      ,@@@@@@@,
   *     *   *     *   ,@@@@@@/@@,  .oo8888o.
- *       * *       * ,&%%&%&&%,@@@@@/@@@@@@,8888\\88/8o
- *        *        *,%&\\%&&%&&%,@@@\\@@@/@@@88\\88888/88'
-  *               * %&&%&%&/%&&%@@\\@@/ /@@@88888\\88888'
-   *             * %&&%/ %&%%&&@@\\ V /@@' `88\\8 `/88'
-    *           *  `&%\\ ` /%&'    |.|        \\ '|8'
+ *       * *       * ,&%%&%&&%,@@@@@/@@@@@@,8888\88/8o
+ *        *        *,%&\%&&%&&%,@@@\@@@/@@@88\88888/88'
+  *               * %&&%&%&/%&&%@@\@@/ /@@@88888\88888'
+   *             * %&&%/ %&%%&&@@\ V /@@' `88\8 `/88'
+    *           *  `&%\ ` /%&'    |.|        \ '|8'
      *         *      |o|        | |         | |
       *       *       |.|        | |         | |
-       *     *    \\/ ._\\//_/__/  ,\\_//__\\/.  \\_//__/_
+       *     *    \/ ._\//_/__/  ,\_//__\/.  \_//__/_
         *   *
          * *
           *
 ```
-
-
 
 ## Additional Options
 1. 6.6 - Add more animations
