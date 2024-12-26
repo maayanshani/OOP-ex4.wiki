@@ -81,6 +81,17 @@ More details after the chart
 - **Features**:
   - Create new objects dynamically while running using random seeds.
 
+- our layers (background sky, ground, sun and sunHalo, night, trees trunk, trees leaves, avatar, fruits, clouds)
+    layer 1: sky (background)
+    layer 2: sunHalo
+    layer 3: sun
+    layer 4: clouds & rain
+    layer 5: trees trunks
+    layer 6: tree leaves
+    layer 7: avatar & fruits & ground
+    layer 8: night
+
+
 ## Peace and Love
 ```
     *****     *****      ,@@@@@@@,
