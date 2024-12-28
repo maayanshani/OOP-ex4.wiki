@@ -16,7 +16,7 @@ More details after the chart
 | 2.1    | Ground                | Maayan      |   DONE   |             |
 | 2.2    | Terrain               | Maayan      |   DONE   |Possible to add cartoon for fruits|
 | 3      | Light and Darkness    | Rotem       |   DONE   |             |
-| 4 + 5  | Sun & SunHalo         | Rotem       |  on work |             |
+| 4 + 5  | Sun & SunHalo         | Rotem       |  DONE    |             |
 | 6      | Avatar                | Maayan      |  DONE    |Possible to add cartoon for the avatar|
 | 6.4    | Numeric life          | Maayan      |  DONE    |             |
 |        | Docstring till now    | Maayan      |  DONE    |             |
