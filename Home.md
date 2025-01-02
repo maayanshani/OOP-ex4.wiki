@@ -24,7 +24,7 @@ More details after the chart
 | 7      | Flora                 |  Rotem      |          |Supposed to be difficult.<br>I guess it will take a lot of time |
 | 7.6    | Layers summary        | M & R       |          |Making sure the game works well|
 | 8      | Cloud                 |  Maayan     |   DONE   |Possible to add cartoon for the cloud|
-| 8.3    | Rain                  | Maayan      |          |             |
+| 8.3    | Rain                  | Maayan      |DONE - but heavy|             |
 | 8.3    | Terrain endless world | Maayan      |          |             |
 | 9      | Endless world         |             |          |             |
 
