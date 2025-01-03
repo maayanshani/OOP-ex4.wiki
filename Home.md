@@ -28,11 +28,11 @@ More details after the chart
 | 8.3    | Terrain endless world | Maayan      |   DONE       |             |
 | 9      | Endless world         |             |   DONE!!!   |             |
 
-more to do - 
+MORE TO DO - 
 1. camera should move only in x axe
 2. avatar wont collide with trucks - need to be fix
 3. docstring
-4. REDME
+4. README
 
 
 ## Peace and Love
