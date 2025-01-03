@@ -11,7 +11,7 @@ More details after the chart
 |--------|-----------------------|-------------|----------|-------------|
 | 0      | Initial Build         | Maayan      |   DONE   |             |
 |        | Constants Class       | Maayan      |   DONE   |             |
-|        | Build Layers          | Rotem       |   DONE - we need to talk about it       |See my comment in the second wiki page|
+|        | Build Layers          | Rotem       |   DONE   |See my comment in the second wiki page|
 | 1      | Sky and Additions     | Rotem       |   DONE   |  what is "additions"?           |
 | 2.1    | Ground                | Maayan      |   DONE   |             |
 | 2.2    | Terrain               | Maayan      |   DONE   |Possible to add cartoon for fruits|
@@ -21,14 +21,18 @@ More details after the chart
 | 6.4    | Numeric life          | Maayan      |  DONE    |             |
 |        | Docstring till now    | Maayan      |  DONE    |             |
 |        | Docstring till now    | Rotem       |          |             |
-| 7      | Flora                 |  Rotem      |          |Supposed to be difficult.<br>I guess it will take a lot of time |
-| 7.6    | Layers summary        | M & R       |          |Making sure the game works well|
+| 7      | Flora                 |  Rotem      |  DONE - trucks need debugging       |Supposed to be difficult.<br>I guess it will take a lot of time |
+| 7.6    | Layers summary        | M & R       |  DONE       |Making sure the game works well|
 | 8      | Cloud                 |  Maayan     |   DONE   |Possible to add cartoon for the cloud|
 | 8.3    | Rain                  | Maayan      |   DONE   |             |
-| 8.3    | Terrain endless world | Maayan      |          |             |
-| 9      | Endless world         |             |          |             |
+| 8.3    | Terrain endless world | Maayan      |   DONE       |             |
+| 9      | Endless world         |             |   DONE!!!   |             |
 
-
+more to do - 
+1. camera should move only in x axe
+2. avatar wont collide with trucks - need to be fix
+3. docstring
+4. REDME
 
 
 ## Peace and Love
