@@ -20,8 +20,8 @@ More details after the chart
 | 6      | Avatar                | Maayan      |  DONE    |Possible to add cartoon for the avatar|
 | 6.4    | Numeric life          | Maayan      |  DONE    |             |
 |        | Docstring till now    | Maayan      |  DONE    |             |
-|        | Docstring till now    | Rotem       |          |             |
-| 7      | Flora                 |  Rotem      |  DONE - trucks need debugging       |Supposed to be difficult.<br>I guess it will take a lot of time |
+|        | Docstring till now    | Rotem       |  DONE        |             |
+| 7      | Flora                 |  Rotem      |  DONE    |Supposed to be difficult.<br>I guess it will take a lot of time |
 | 7.6    | Layers summary        | M & R       |  DONE       |Making sure the game works well|
 | 8      | Cloud                 |  Maayan     |   DONE   |Possible to add cartoon for the cloud|
 | 8.3    | Rain                  | Maayan      |   DONE   |             |
@@ -29,10 +29,10 @@ More details after the chart
 | 9      | Endless world         |             |   DONE!!!   |             |
 
 MORE TO DO - 
-1. camera should move only in x axe
-2. avatar wont collide with trucks - need to be fix
-3. docstring
-4. README
+1. camera should move only in x axe - DONE
+2. avatar wont collide with trucks - DONE
+3. docstring - DONE
+4. README - DONE
 
 
 ## Peace and Love
